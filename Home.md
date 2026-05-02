@@ -9,6 +9,7 @@ This wiki is written for server owners, administrators, builders, and developers
 ## Why VortexCrates stands above typical crate plugins
 
 - 41 built-in crate animations, ranging from classic GUI rolls to world-space particle showcases.
+- A 20-feature progression and engagement pack: Lucky Hour, Crate Mastery, Crate Pass, Daily Quests, Mystery Crates, Reroll Tokens, Pending Vault, Auto-Sell, Crate Gifting, Mythic Hall of Fame, Anti-AFK Guard, Idle Aura, Key Combiner, Tier Unlocks, Reward Insurance, and more. See [Feature Pack and Progression](Feature-Pack-and-Progression).
 - Selective rewards so players can choose from curated options instead of always gambling blindly.
 - Portable crate items that let crates exist as inventory items, not only as placed blocks.
 - Multi-key requirements for advanced progression design and layered crate economies.
@@ -22,6 +23,7 @@ This wiki is written for server owners, administrators, builders, and developers
 - [Commands and Permissions](Commands-and-Permissions)
 - [Crate Configuration](Crate-Configuration)
 - [Rewards and Progression](Rewards-and-Progression)
+- [Feature Pack and Progression](Feature-Pack-and-Progression)
 - [Animations and Visuals](Animations-and-Visuals)
 - [Storage and Networks](Storage-and-Networks)
 - [Admin Tools and Operations](Admin-Tools-and-Operations)

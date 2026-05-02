@@ -5,6 +5,7 @@
 - [Commands and Permissions](Commands-and-Permissions)
 - [Crate Configuration](Crate-Configuration)
 - [Rewards and Progression](Rewards-and-Progression)
+- [Feature Pack and Progression](Feature-Pack-and-Progression)
 - [Animations and Visuals](Animations-and-Visuals)
 - [Storage and Networks](Storage-and-Networks)
 - [Admin Tools and Operations](Admin-Tools-and-Operations)

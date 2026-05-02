@@ -150,3 +150,43 @@ That means a single crate can reward:
 - match the animation style to the crate theme
 - use selective rewards only where player agency improves the design
 - reserve multi-key requirements for progression or prestige content
+
+## Feature Pack — extra fields
+
+These optional fields are recognized by the [Feature Pack and Progression](Feature-Pack-and-Progression) module.
+
+### Crate-level
+
+| Field | Type | Meaning |
+|---|---|---|
+| `mystery-pool` | `string[]` | List of crate ids this crate redirects to on open. The pick is uniform random and resolved before the reward roll. |
+
+```yaml
+id: mystery_box
+mystery-pool: [common_crate, rare_crate, epic_crate]
+```
+
+### Per-reward
+
+| Field | Type | Default | Meaning |
+|---|---|---|---|
+| `mythic` | `boolean` | `false` | Marks the reward as Mythic — triggers Jackpot Broadcast, Showcase Hologram, Discord webhook and Hall of Fame entry. |
+| `animation-override` | `string` | (none) | Use this animation type instead of the crate default for this single reward. |
+| `world-whitelist` | `string[]` | (any) | Reward is only eligible while the player is in one of these worlds. |
+| `min-player-level` | `int` | `-1` | Player must be at least this XP level to win the reward. |
+| `auto-sell-price` | `int` | `-1` | Price paid to opted-in players when this reward is auto-sold. Falls back to `salvage-value` if unset. |
+| `required-quests` | `string[]` | (none) | The named quests must all be completed before this reward becomes eligible. |
+| `tier-unlock-requirements` | `string[]` | (none) | Tokens like `mastery:25`, `pass:50`, `quest:weekly-grinder`. All must pass. |
+
+```yaml
+rewards:
+  - id: dragon_egg
+    rarity: mythic
+    mythic: true
+    animation-override: HALO
+    world-whitelist: ["world", "world_nether"]
+    min-player-level: 30
+    auto-sell-price: 5000
+    required-quests: ["weekly-grinder"]
+    tier-unlock-requirements: ["mastery:25"]
+```

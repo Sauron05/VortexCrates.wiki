@@ -35,6 +35,25 @@ VortexCrates uses `/vortexcrates` as the main command, with these aliases:
 | `/vc lb [opens|lucky|<crate>]` | Alias for leaderboard | none |
 | `/vc audit [count]` | Shows recent admin audit entries | `vortexcrates.command.audit` |
 
+## Feature Pack Commands
+
+These commands ship with the [Feature Pack and Progression](Feature-Pack-and-Progression) module.
+
+| Command | What it does | Permission |
+|---|---|---|
+| `/vc gift <player> <crate> [count]` | Send virtual keys to another player | `vortexcrates.command.gift` (default true) |
+| `/vc vault` | Open the player's Pending Reward Vault | none |
+| `/vc historygui` (alias `/vc hgui`) | Open the 54-slot personal history GUI | none |
+| `/vc stats` | Open the server-wide stats GUI | none |
+| `/vc pass` | Show Crate Pass points and tier list | none |
+| `/vc mastery` (alias `/vc level`) | Show Crate Mastery level and XP bar | none |
+| `/vc quests` | Show daily / weekly quest progress | none |
+| `/vc autosell` | List opted-in reward ids for auto-sell | none |
+| `/vc autosell toggle <rewardId>` | Toggle a reward id in/out of the auto-sell list | none |
+| `/vc rerolltoken <player> [count]` | Grant Reroll Tokens to a player | `vortexcrates.command.rerolltoken` |
+| `/vc luckyhour <start\|stop\|status> [minutes] [multiplier]` | Toggle the server-wide Lucky Hour buff | `vortexcrates.command.luckyhour` |
+| `/vc hof` (alias `/vc halloffame`) | Show the Mythic Hall of Fame | none |
+
 ## Common Examples
 
 ```text

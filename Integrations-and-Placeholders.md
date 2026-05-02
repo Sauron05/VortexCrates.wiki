@@ -40,6 +40,32 @@ Verified placeholders documented by the project:
 | `%vortexcrates_dust%` | current dust balance |
 | `%vortexcrates_luck_<crate>%` | pity counter value |
 
+### Feature Pack Placeholders
+
+These are exposed by the [Feature Pack and Progression](Feature-Pack-and-Progression) module:
+
+| Placeholder | Meaning |
+|---|---|
+| `%vortexcrates_mastery_level%` | Crate Mastery level |
+| `%vortexcrates_mastery_xp%` | Total XP earned |
+| `%vortexcrates_mastery_next%` | XP threshold for next level |
+| `%vortexcrates_mastery_needed%` | XP remaining to next level |
+| `%vortexcrates_mastery_progress%` | Percent into current level (0–100, 1 decimal) |
+| `%vortexcrates_pass_points%` | Crate Pass points earned this season |
+| `%vortexcrates_pass_tier%` | Highest pass tier reached |
+| `%vortexcrates_pass_next_tier%` | Next pass tier threshold (or `MAX`) |
+| `%vortexcrates_luckyhour_active%` | `true` / `false` |
+| `%vortexcrates_luckyhour_multiplier%` | Current Lucky Hour multiplier (or `1.00`) |
+| `%vortexcrates_luckyhour_remaining%` | Seconds remaining (or `0`) |
+| `%vortexcrates_vault_count%` | Items waiting in the Pending Vault |
+| `%vortexcrates_reroll_tokens%` | Reroll Tokens currently in inventory |
+| `%vortexcrates_autosell_count%` | Reward ids the player has opted-in for auto-sell |
+| `%vortexcrates_afk%` | `true` if the player is currently AFK |
+| `%vortexcrates_quest_<id>_progress%` | Current progress for a configured quest |
+| `%vortexcrates_quest_<id>_goal%` | Goal value for that quest |
+| `%vortexcrates_quest_<id>_done%` | `true` if completed |
+| `%vortexcrates_hof_<rank>%` | Mythic Hall of Fame entry, 1..50, formatted `Player » Reward (crate)` |
+
 ## MiniMessage Support
 
 Player-facing strings are designed around MiniMessage. That means you can use:
